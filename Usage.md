@@ -13,7 +13,9 @@ Even when not refereeing, Brigitta serves as a great IRC client to work with. He
 - Incoming DM: red
 - Username mentioned outside of DM: filled red
 - Multiplayer lobby, user mentiones "ref" or "referee": filled yellow
+
 ![Chat display 1](images/chat-1.png)
+
 ![Chat display 2](images/chat-2.png)
 
 ## Referee Interface
@@ -25,12 +27,19 @@ Even when not refereeing, Brigitta serves as a great IRC client to work with. He
 ### Interface
 When in referee mode, the following is added to the UI:
 - Lobby information
+
 ![Lobby information](images/ref-1.png)
+
 - Lobby timer settings and buttons
+
 ![Lobby timer settings](images/ref-2.png)
+
 - Mod Selection
+
 ![Mod selection](images/ref-3.png)
+
 - Player view
+
 ![Player view](images/ref-4.png)
 
 #### Lobby information
